@@ -1,6 +1,6 @@
-# TreinoOS – web
+# Tappiz – web
 
-Soporte, política de privacidad y borrar cuenta de TreinoOS, publicadas con GitHub Pages. Español e inglés.
+Soporte, política de privacidad y borrar cuenta de Tappiz, publicadas con GitHub Pages. Español e inglés.
 
 - `index.html`: soporte
 - `privacy.html`: política de privacidad (al cambiarla, actualizar también su fecha)
